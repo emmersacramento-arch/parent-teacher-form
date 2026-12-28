@@ -36,3 +36,7 @@ Open `showcase.html` to see the live form next to its source code.
 - **Precise selectors:** `label:not(.contact-method)` and `input:not(.contact-method-radio-btn)`.
 - **A flexible container:** `width: 80%`, `max-width: 600px` and `margin: 20px auto`.
 - **Interactive states:** a `:hover` color on the submit button.
+- A responsive parent-teacher conference sign-up form built with plain. 
+## Credits
+
+(https://www.freecodecamp.org/). The workshop idea comes from their Responsive Web Design curriculum.
