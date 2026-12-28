@@ -1,7 +1,6 @@
 # Parent Teacher Conference Form
 
-A responsive parent-teacher conference sign-up form built with plain HTML and CSS. It is a workshop project from freeCodeCamp's Responsive Web Design certification.
-
+A responsive parent-teacher conference sign-up form built with plain HTML and CSS. I designed and coded this project myself
 [Leia em português](README.pt-BR.md)
 
 ![Preview of the Parent Teacher Conference Form](preview.png)
