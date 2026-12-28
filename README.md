@@ -36,7 +36,3 @@ Open `showcase.html` to see the live form next to its source code.
 - **Precise selectors:** `label:not(.contact-method)` and `input:not(.contact-method-radio-btn)`.
 - **A flexible container:** `width: 80%`, `max-width: 600px` and `margin: 20px auto`.
 - **Interactive states:** a `:hover` color on the submit button.
-
-## Credits
-
-Built as part of the [freeCodeCamp](https://www.freecodecamp.org/) Responsive Web Design certification.
