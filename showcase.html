@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parent Teacher Conference Form</title>
+<style>
+:root{--bg:#0a0f2e;--panel:#111844;--panel2:#0d1338;--line:#26306b;--ink:#eef1ff;--muted:#a9b3e6;--blue:#4169e1;--green:#90ee90;--code:#0a0e28;--h:720px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:40px 20px 60px}
+h1{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}
+.lead{max-width:62ch;color:var(--muted);margin:0 0 28px;font-size:1.1rem}
+.stage{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:20px;align-items:start}
+.pane{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;background:var(--panel2);border-bottom:1px solid var(--line);min-height:46px}
+.bar h2{font-size:.95rem;margin:0;font-weight:600;color:var(--muted)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+button{font:inherit;font-size:.88rem;border-radius:8px;padding:5px 12px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--muted)}
+button[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.copy{border-color:var(--green);color:var(--green)}
+button:focus-visible,a:focus-visible,iframe:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+iframe{display:block;width:100%;height:calc(var(--h) - 46px);border:0;background:#191970}
+pre{margin:0;padding:14px 0;overflow:auto;height:calc(var(--h) - 46px);background:var(--code);font:13.5px/1.65 ui-monospace,"SF Mono",Consolas,"Liberation Mono",monospace;color:#e6eaff;counter-reset:n}
+.l{display:block;white-space:pre;padding-right:16px}
+.l::before{counter-increment:n;content:counter(n);display:inline-block;width:3.2ch;margin-right:16px;text-align:right;color:#5560a0;user-select:none}
+.t,.p{color:#7dd3fc}.a,.sel{color:#ffd479}.s{color:#a5f3a1}
+.practice{margin-top:48px}
+.practice h2{font-size:1.4rem;margin:0 0 14px}
+.practice ul{margin:0;padding:0;list-style:none;columns:2;column-gap:36px}
+.practice li{break-inside:avoid;margin:0 0 16px;color:var(--muted)}
+.practice li strong{display:block;color:var(--ink)}
+code{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-size:.9em;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:1px 5px;color:var(--green)}
+footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+footer a{color:var(--green)}
+@media (max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}:root{--h:640px}.practice ul{columns:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Parent Teacher Conference Form</h1>
+<p class="lead">A responsive sign-up form built with plain HTML and CSS: no JavaScript, no frameworks. Try the live form, then read the code that powers it.</p>
+</header>
+
+<main class="stage">
+<section class="pane" aria-labelledby="demo-title">
+<div class="bar"><h2 id="demo-title">Live preview</h2></div>
+<iframe title="Live preview of the Parent Teacher Conference Form" sandbox="allow-same-origin" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Parent Teacher Conference Form&lt;/title&gt;
+    &lt;style&gt;
+body {
+  background-color: MidnightBlue;
+  color: whitesmoke;
+}
+
+.container {
+  background-color: #ffffff1a;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin: 20px auto;
+  padding: 10px 20px;
+  box-shadow: 0 5px 15px black;
+}
+
+.center {
+  text-align: center;
+}
+
+.description {
+  font-size: 1.2rem;
+}
+
+fieldset {
+  border: 1px solid gray;
+  border-radius: 5px;
+  margin: 20px 0;
+  padding: 20px;
+}
+
+fieldset legend {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+label {
+  font-size: 1.2rem;
+}
+
+label:not(.contact-method) {
+  display: block;
+  margin: 10px 0;
+}
+
+input:not(.contact-method-radio-btn),
+textarea {
+  background-color: #ffffff1a;
+  width: 95%;
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+input,
+input::placeholder,
+textarea {
+  color: whitesmoke;
+}
+
+.contact-method-radio-btn {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid gray;
+  vertical-align: bottom;
+}
+
+.contact-method-radio-btn::before {
+  display: block;
+  content: &quot; &quot;;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: translate(3px, 3px) scale(0);
+  transition: all 0.3s ease-in;
+}
+
+.contact-method-radio-btn:checked::before {
+  transform: translate(3px, 3px) scale(1);
+  background-color: lightgreen;
+}
+
+.submit-btn {
+  cursor: pointer;
+  background-color: royalblue;
+  color: whitesmoke;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  display: block;
+  margin: auto;
+}
+
+.submit-btn:hover {
+  background-color: midnightblue;
+}
+
+&lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;main class=&quot;container&quot;&gt;
+      &lt;h1 class=&quot;title center&quot;&gt;Parent Teacher Conference Form&lt;/h1&gt;
+      &lt;p class=&quot;description center&quot;&gt;Please fill out the form below to help schedule your parent-teacher conference.&lt;/p&gt;
+
+      &lt;form&gt;
+        &lt;fieldset&gt;
+          &lt;legend&gt;Student Information&lt;/legend&gt;
+          &lt;label for=&quot;student-name&quot;&gt;Full Name: &lt;/label&gt;
+          &lt;input
+            type=&quot;text&quot;
+            name=&quot;student-name&quot;
+            id=&quot;student-name&quot;
+            required
+            placeholder=&quot;E.g., Jane Doe&quot;
+          /&gt;
+
+          &lt;label for=&quot;grade&quot;&gt;Student Grade: &lt;/label&gt;
+          &lt;input
+            type=&quot;number&quot;
+            name=&quot;grade&quot;
+            id=&quot;grade&quot;
+            required
+            placeholder=&quot;E.g., 4&quot;
+          /&gt;
+        &lt;/fieldset&gt;
+
+        &lt;fieldset&gt;
+          &lt;legend&gt;Parent/Guardian Information&lt;/legend&gt;
+          &lt;label for=&quot;parent-name&quot;&gt;Parent/Guardian Name: &lt;/label&gt;
+          &lt;input
+            type=&quot;text&quot;
+            name=&quot;parent-name&quot;
+            id=&quot;parent-name&quot;
+            required
+            placeholder=&quot;E.g., Nancy Doe&quot;
+          /&gt;
+        &lt;/fieldset&gt;
+
+        &lt;fieldset&gt;
+          &lt;legend&gt;Preferred Contact Method&lt;/legend&gt;
+          &lt;label class=&quot;contact-method&quot; for=&quot;email&quot;&gt;Email: &lt;/label&gt;
+          &lt;input
+            id=&quot;email&quot;
+            class=&quot;contact-method-radio-btn&quot;
+            type=&quot;radio&quot;
+            name=&quot;contact-method&quot;
+            value=&quot;email&quot;
+            checked
+          /&gt;
+
+          &lt;label class=&quot;contact-method&quot; for=&quot;phone&quot;&gt;Phone: &lt;/label&gt;
+          &lt;input
+            id=&quot;phone&quot;
+            class=&quot;contact-method-radio-btn&quot;
+            type=&quot;radio&quot;
+            name=&quot;contact-method&quot;
+            value=&quot;phone&quot;
+          /&gt;
+        &lt;/fieldset&gt;
+
+        &lt;fieldset&gt;
+          &lt;legend&gt;Additional Notes&lt;/legend&gt;
+          &lt;label for=&quot;notes&quot;&gt;Any specific concerns or topics you&#x27;d like to discuss?&lt;/label&gt;
+          &lt;textarea id=&quot;notes&quot; name=&quot;notes&quot; rows=&quot;4&quot; cols=&quot;50&quot;&gt;&lt;/textarea&gt;
+        &lt;/fieldset&gt;
+
+        &lt;button class=&quot;submit-btn&quot; type=&quot;submit&quot;&gt;Submit Form&lt;/button&gt;
+      &lt;/form&gt;
+    &lt;/main&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+</section>
+
+<section class="pane" aria-label="Source code">
+<div class="bar">
+<div class="tabs" role="tablist" aria-label="Project files">
+<button role="tab" id="tab-html" data-file="index.html" aria-selected="true" aria-controls="panel-html">index.html</button>
+<button role="tab" id="tab-css" data-file="styles.css" aria-selected="false" aria-controls="panel-css">styles.css</button>
+</div>
+<button class="copy" id="copy" type="button">Copy file</button>
+</div>
+<pre id="panel-html" role="tabpanel" aria-labelledby="tab-html" data-panel="index.html" tabindex="0"><span class="l">&lt;<span class="t">!DOCTYPE</span> html&gt;</span><span class="l">&lt;<span class="t">html</span> <span class="a">lang</span>=<span class="s">&quot;en&quot;</span>&gt;</span><span class="l">  &lt;<span class="t">head</span>&gt;</span><span class="l">    &lt;<span class="t">meta</span> <span class="a">charset</span>=<span class="s">&quot;utf-8&quot;</span>&gt;</span><span class="l">    &lt;<span class="t">meta</span> <span class="a">name</span>=<span class="s">&quot;viewport&quot;</span> <span class="a">content</span>=<span class="s">&quot;width=device-width, initial-scale=1.0&quot;</span>&gt;</span><span class="l">    &lt;<span class="t">title</span>&gt;Parent Teacher Conference Form&lt;/<span class="t">title</span>&gt;</span><span class="l">    &lt;<span class="t">link</span> <span class="a">rel</span>=<span class="s">&quot;stylesheet&quot;</span> <span class="a">href</span>=<span class="s">&quot;./styles.css&quot;</span> /&gt;</span><span class="l">  &lt;/<span class="t">head</span>&gt;</span><span class="l">  &lt;<span class="t">body</span>&gt;</span><span class="l">    &lt;<span class="t">main</span> <span class="a">class</span>=<span class="s">&quot;container&quot;</span>&gt;</span><span class="l">      &lt;<span class="t">h1</span> <span class="a">class</span>=<span class="s">&quot;title center&quot;</span>&gt;Parent Teacher Conference Form&lt;/<span class="t">h1</span>&gt;</span><span class="l">      &lt;<span class="t">p</span> <span class="a">class</span>=<span class="s">&quot;description center&quot;</span>&gt;Please fill out the form below to help schedule your parent-teacher conference.&lt;/<span class="t">p</span>&gt;</span><span class="l"></span><span class="l">      &lt;<span class="t">form</span>&gt;</span><span class="l">        &lt;<span class="t">fieldset</span>&gt;</span><span class="l">          &lt;<span class="t">legend</span>&gt;Student Information&lt;/<span class="t">legend</span>&gt;</span><span class="l">          &lt;<span class="t">label</span> <span class="a">for</span>=<span class="s">&quot;student-name&quot;</span>&gt;Full Name: &lt;/<span class="t">label</span>&gt;</span><span class="l">          &lt;<span class="t">input</span></span><span class="l">            <span class="a">type</span>=<span class="s">&quot;text&quot;</span></span><span class="l">            <span class="a">name</span>=<span class="s">&quot;student-name&quot;</span></span><span class="l">            <span class="a">id</span>=<span class="s">&quot;student-name&quot;</span></span><span class="l">            <span class="a">required</span></span><span class="l">            <span class="a">placeholder</span>=<span class="s">&quot;E.g., Jane Doe&quot;</span></span><span class="l">          /&gt;</span><span class="l"></span><span class="l">          &lt;<span class="t">label</span> <span class="a">for</span>=<span class="s">&quot;grade&quot;</span>&gt;Student Grade: &lt;/<span class="t">label</span>&gt;</span><span class="l">          &lt;<span class="t">input</span></span><span class="l">            <span class="a">type</span>=<span class="s">&quot;number&quot;</span></span><span class="l">            <span class="a">name</span>=<span class="s">&quot;grade&quot;</span></span><span class="l">            <span class="a">id</span>=<span class="s">&quot;grade&quot;</span></span><span class="l">            <span class="a">required</span></span><span class="l">            <span class="a">placeholder</span>=<span class="s">&quot;E.g., 4&quot;</span></span><span class="l">          /&gt;</span><span class="l">        &lt;/<span class="t">fieldset</span>&gt;</span><span class="l"></span><span class="l">        &lt;<span class="t">fieldset</span>&gt;</span><span class="l">          &lt;<span class="t">legend</span>&gt;Parent/Guardian Information&lt;/<span class="t">legend</span>&gt;</span><span class="l">          &lt;<span class="t">label</span> <span class="a">for</span>=<span class="s">&quot;parent-name&quot;</span>&gt;Parent/Guardian Name: &lt;/<span class="t">label</span>&gt;</span><span class="l">          &lt;<span class="t">input</span></span><span class="l">            <span class="a">type</span>=<span class="s">&quot;text&quot;</span></span><span class="l">            <span class="a">name</span>=<span class="s">&quot;parent-name&quot;</span></span><span class="l">            <span class="a">id</span>=<span class="s">&quot;parent-name&quot;</span></span><span class="l">            <span class="a">required</span></span><span class="l">            <span class="a">placeholder</span>=<span class="s">&quot;E.g., Nancy Doe&quot;</span></span><span class="l">          /&gt;</span><span class="l">        &lt;/<span class="t">fieldset</span>&gt;</span><span class="l"></span><span class="l">        &lt;<span class="t">fieldset</span>&gt;</span><span class="l">          &lt;<span class="t">legend</span>&gt;Preferred Contact Method&lt;/<span class="t">legend</span>&gt;</span><span class="l">          &lt;<span class="t">label</span> <span class="a">class</span>=<span class="s">&quot;contact-method&quot;</span> <span class="a">for</span>=<span class="s">&quot;email&quot;</span>&gt;Email: &lt;/<span class="t">label</span>&gt;</span><span class="l">          &lt;<span class="t">input</span></span><span class="l">            <span class="a">id</span>=<span class="s">&quot;email&quot;</span></span><span class="l">            <span class="a">class</span>=<span class="s">&quot;contact-method-radio-btn&quot;</span></span><span class="l">            <span class="a">type</span>=<span class="s">&quot;radio&quot;</span></span><span class="l">            <span class="a">name</span>=<span class="s">&quot;contact-method&quot;</span></span><span class="l">            <span class="a">value</span>=<span class="s">&quot;email&quot;</span></span><span class="l">            <span class="a">checked</span></span><span class="l">          /&gt;</span><span class="l"></span><span class="l">          &lt;<span class="t">label</span> <span class="a">class</span>=<span class="s">&quot;contact-method&quot;</span> <span class="a">for</span>=<span class="s">&quot;phone&quot;</span>&gt;Phone: &lt;/<span class="t">label</span>&gt;</span><span class="l">          &lt;<span class="t">input</span></span><span class="l">            <span class="a">id</span>=<span class="s">&quot;phone&quot;</span></span><span class="l">            <span class="a">class</span>=<span class="s">&quot;contact-method-radio-btn&quot;</span></span><span class="l">            <span class="a">type</span>=<span class="s">&quot;radio&quot;</span></span><span class="l">            <span class="a">name</span>=<span class="s">&quot;contact-method&quot;</span></span><span class="l">            <span class="a">value</span>=<span class="s">&quot;phone&quot;</span></span><span class="l">          /&gt;</span><span class="l">        &lt;/<span class="t">fieldset</span>&gt;</span><span class="l"></span><span class="l">        &lt;<span class="t">fieldset</span>&gt;</span><span class="l">          &lt;<span class="t">legend</span>&gt;Additional Notes&lt;/<span class="t">legend</span>&gt;</span><span class="l">          &lt;<span class="t">label</span> <span class="a">for</span>=<span class="s">&quot;notes&quot;</span>&gt;Any specific concerns or topics you&#x27;d like to discuss?&lt;/<span class="t">label</span>&gt;</span><span class="l">          &lt;<span class="t">textarea</span> <span class="a">id</span>=<span class="s">&quot;notes&quot;</span> <span class="a">name</span>=<span class="s">&quot;notes&quot;</span> <span class="a">rows</span>=<span class="s">&quot;4&quot;</span> <span class="a">cols</span>=<span class="s">&quot;50&quot;</span>&gt;&lt;/<span class="t">textarea</span>&gt;</span><span class="l">        &lt;/<span class="t">fieldset</span>&gt;</span><span class="l"></span><span class="l">        &lt;<span class="t">button</span> <span class="a">class</span>=<span class="s">&quot;submit-btn&quot;</span> <span class="a">type</span>=<span class="s">&quot;submit&quot;</span>&gt;Submit Form&lt;/<span class="t">button</span>&gt;</span><span class="l">      &lt;/<span class="t">form</span>&gt;</span><span class="l">    &lt;/<span class="t">main</span>&gt;</span><span class="l">  &lt;/<span class="t">body</span>&gt;</span><span class="l">&lt;/<span class="t">html</span>&gt;</span></pre>
+<pre id="panel-css" role="tabpanel" aria-labelledby="tab-css" data-panel="styles.css" tabindex="0" hidden><span class="l"><span class="sel">body {</span></span><span class="l">  <span class="p">background-color</span>: MidnightBlue;</span><span class="l">  <span class="p">color</span>: whitesmoke;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.container {</span></span><span class="l">  <span class="p">background-color</span>: #ffffff1a;</span><span class="l">  <span class="p">width</span>: 80%;</span><span class="l">  <span class="p">max-width</span>: 600px;</span><span class="l">  <span class="p">border-radius</span>: 10px;</span><span class="l">  <span class="p">margin</span>: 20px auto;</span><span class="l">  <span class="p">padding</span>: 10px 20px;</span><span class="l">  <span class="p">box-shadow</span>: 0 5px 15px black;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.center {</span></span><span class="l">  <span class="p">text-align</span>: center;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.description {</span></span><span class="l">  <span class="p">font-size</span>: 1.2rem;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">fieldset {</span></span><span class="l">  <span class="p">border</span>: 1px solid gray;</span><span class="l">  <span class="p">border-radius</span>: 5px;</span><span class="l">  <span class="p">margin</span>: 20px 0;</span><span class="l">  <span class="p">padding</span>: 20px;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">fieldset legend {</span></span><span class="l">  <span class="p">font-size</span>: 1.3rem;</span><span class="l">  <span class="p">font-weight</span>: 600;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">label {</span></span><span class="l">  <span class="p">font-size</span>: 1.2rem;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">label:not(.contact-method) {</span></span><span class="l">  <span class="p">display</span>: block;</span><span class="l">  <span class="p">margin</span>: 10px 0;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">input:not(.contact-method-radio-btn),</span></span><span class="l"><span class="sel">textarea {</span></span><span class="l">  <span class="p">background-color</span>: #ffffff1a;</span><span class="l">  <span class="p">width</span>: 95%;</span><span class="l">  <span class="p">border</span>: 1px solid gray;</span><span class="l">  <span class="p">border-radius</span>: 5px;</span><span class="l">  <span class="p">padding</span>: 10px;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">input,</span></span><span class="l"><span class="sel">input::placeholder,</span></span><span class="l"><span class="sel">textarea {</span></span><span class="l">  <span class="p">color</span>: whitesmoke;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.contact-method-radio-btn {</span></span><span class="l">  <span class="p">appearance</span>: none;</span><span class="l">  <span class="p">width</span>: 20px;</span><span class="l">  <span class="p">height</span>: 20px;</span><span class="l">  <span class="p">border-radius</span>: 50%;</span><span class="l">  <span class="p">border</span>: 2px solid gray;</span><span class="l">  <span class="p">vertical-align</span>: bottom;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.contact-method-radio-btn::before {</span></span><span class="l">  <span class="p">display</span>: block;</span><span class="l">  <span class="p">content</span>: &quot; &quot;;</span><span class="l">  <span class="p">width</span>: 10px;</span><span class="l">  <span class="p">height</span>: 10px;</span><span class="l">  <span class="p">border-radius</span>: 50%;</span><span class="l">  <span class="p">transform</span>: translate(3px, 3px) scale(0);</span><span class="l">  <span class="p">transition</span>: all 0.3s ease-in;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.contact-method-radio-btn:checked::before {</span></span><span class="l">  <span class="p">transform</span>: translate(3px, 3px) scale(1);</span><span class="l">  <span class="p">background-color</span>: lightgreen;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.submit-btn {</span></span><span class="l">  <span class="p">cursor</span>: pointer;</span><span class="l">  <span class="p">background-color</span>: royalblue;</span><span class="l">  <span class="p">color</span>: whitesmoke;</span><span class="l">  <span class="p">border</span>: none;</span><span class="l">  <span class="p">border-radius</span>: 6px;</span><span class="l">  <span class="p">padding</span>: 12px 20px;</span><span class="l">  <span class="p">font-size</span>: 1.1rem;</span><span class="l">  <span class="p">display</span>: block;</span><span class="l">  <span class="p">margin</span>: auto;</span><span class="l">}</span><span class="l"></span><span class="l"><span class="sel">.submit-btn:hover {</span></span><span class="l">  <span class="p">background-color</span>: midnightblue;</span><span class="l">}</span></pre>
+</section>
+</main>
+
+<section class="practice">
+<h2>What this project practices</h2>
+<ul>
+<li><strong>Accessible form structure</strong>Each <code>fieldset</code> groups related fields under a <code>legend</code>, and every <code>label</code> is tied to its input with <code>for</code> and <code>id</code>.</li>
+<li><strong>Validation without JavaScript</strong><code>required</code>, <code>type="number"</code> and <code>placeholder</code> make the browser check the fields for me.</li>
+<li><strong>A custom radio button</strong>The default circle is hidden with <code>appearance: none</code>. A <code>::before</code> dot grows with <code>transform</code> and <code>transition</code> when the input is <code>:checked</code>.</li>
+<li><strong>Precise selectors</strong><code>label:not(.contact-method)</code> and <code>input:not(.contact-method-radio-btn)</code> style most fields without touching the radio buttons.</li>
+<li><strong>A flexible container</strong><code>width: 80%</code> with <code>max-width: 600px</code> and <code>margin: 20px auto</code> keeps the form centered on any screen.</li>
+<li><strong>Interactive states</strong>The submit button changes color on <code>:hover</code> and shows a pointer cursor.</li>
+</ul>
+</section>
+
+<footer>Built for freeCodeCamp's Responsive Web Design certification. <a href="index.html">Open the form on its own</a>.</footer>
+</div>
+
+<script type="application/json" id="src">{"index.html": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Parent Teacher Conference Form<\/title>\n    <link rel=\"stylesheet\" href=\"./styles.css\" />\n  <\/head>\n  <body>\n    <main class=\"container\">\n      <h1 class=\"title center\">Parent Teacher Conference Form<\/h1>\n      <p class=\"description center\">Please fill out the form below to help schedule your parent-teacher conference.<\/p>\n\n      <form>\n        <fieldset>\n          <legend>Student Information<\/legend>\n          <label for=\"student-name\">Full Name: <\/label>\n          <input\n            type=\"text\"\n            name=\"student-name\"\n            id=\"student-name\"\n            required\n            placeholder=\"E.g., Jane Doe\"\n          />\n\n          <label for=\"grade\">Student Grade: <\/label>\n          <input\n            type=\"number\"\n            name=\"grade\"\n            id=\"grade\"\n            required\n            placeholder=\"E.g., 4\"\n          />\n        <\/fieldset>\n\n        <fieldset>\n          <legend>Parent/Guardian Information<\/legend>\n          <label for=\"parent-name\">Parent/Guardian Name: <\/label>\n          <input\n            type=\"text\"\n            name=\"parent-name\"\n            id=\"parent-name\"\n            required\n            placeholder=\"E.g., Nancy Doe\"\n          />\n        <\/fieldset>\n\n        <fieldset>\n          <legend>Preferred Contact Method<\/legend>\n          <label class=\"contact-method\" for=\"email\">Email: <\/label>\n          <input\n            id=\"email\"\n            class=\"contact-method-radio-btn\"\n            type=\"radio\"\n            name=\"contact-method\"\n            value=\"email\"\n            checked\n          />\n\n          <label class=\"contact-method\" for=\"phone\">Phone: <\/label>\n          <input\n            id=\"phone\"\n            class=\"contact-method-radio-btn\"\n            type=\"radio\"\n            name=\"contact-method\"\n            value=\"phone\"\n          />\n        <\/fieldset>\n\n        <fieldset>\n          <legend>Additional Notes<\/legend>\n          <label for=\"notes\">Any specific concerns or topics you'd like to discuss?<\/label>\n          <textarea id=\"notes\" name=\"notes\" rows=\"4\" cols=\"50\"><\/textarea>\n        <\/fieldset>\n\n        <button class=\"submit-btn\" type=\"submit\">Submit Form<\/button>\n      <\/form>\n    <\/main>\n  <\/body>\n<\/html>\n", "styles.css": "body {\n  background-color: MidnightBlue;\n  color: whitesmoke;\n}\n\n.container {\n  background-color: #ffffff1a;\n  width: 80%;\n  max-width: 600px;\n  border-radius: 10px;\n  margin: 20px auto;\n  padding: 10px 20px;\n  box-shadow: 0 5px 15px black;\n}\n\n.center {\n  text-align: center;\n}\n\n.description {\n  font-size: 1.2rem;\n}\n\nfieldset {\n  border: 1px solid gray;\n  border-radius: 5px;\n  margin: 20px 0;\n  padding: 20px;\n}\n\nfieldset legend {\n  font-size: 1.3rem;\n  font-weight: 600;\n}\n\nlabel {\n  font-size: 1.2rem;\n}\n\nlabel:not(.contact-method) {\n  display: block;\n  margin: 10px 0;\n}\n\ninput:not(.contact-method-radio-btn),\ntextarea {\n  background-color: #ffffff1a;\n  width: 95%;\n  border: 1px solid gray;\n  border-radius: 5px;\n  padding: 10px;\n}\n\ninput,\ninput::placeholder,\ntextarea {\n  color: whitesmoke;\n}\n\n.contact-method-radio-btn {\n  appearance: none;\n  width: 20px;\n  height: 20px;\n  border-radius: 50%;\n  border: 2px solid gray;\n  vertical-align: bottom;\n}\n\n.contact-method-radio-btn::before {\n  display: block;\n  content: \" \";\n  width: 10px;\n  height: 10px;\n  border-radius: 50%;\n  transform: translate(3px, 3px) scale(0);\n  transition: all 0.3s ease-in;\n}\n\n.contact-method-radio-btn:checked::before {\n  transform: translate(3px, 3px) scale(1);\n  background-color: lightgreen;\n}\n\n.submit-btn {\n  cursor: pointer;\n  background-color: royalblue;\n  color: whitesmoke;\n  border: none;\n  border-radius: 6px;\n  padding: 12px 20px;\n  font-size: 1.1rem;\n  display: block;\n  margin: auto;\n}\n\n.submit-btn:hover {\n  background-color: midnightblue;\n}\n"}</script>
+<script>
+(function () {
+  var SRC = JSON.parse(document.getElementById('src').textContent);
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var panels = document.querySelectorAll('[data-panel]');
+  var current = 'index.html';
+  function select(file) {
+    current = file;
+    tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t.dataset.file === file)); });
+    panels.forEach(function (p) { p.hidden = p.dataset.panel !== file; });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { select(t.dataset.file); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        n.focus(); select(n.dataset.file);
+      }
+    });
+  });
+  var btn = document.getElementById('copy');
+  btn.addEventListener('click', function () {
+    var ok = false;
+    try { navigator.clipboard.writeText(SRC[current]); ok = true; } catch (e) {}
+    btn.textContent = ok ? 'Copied!' : 'Select the code to copy';
+    setTimeout(function () { btn.textContent = 'Copy file'; }, 1800);
+  });
+})();
+</script>
+</body>
+</html>
